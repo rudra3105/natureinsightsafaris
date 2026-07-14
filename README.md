@@ -119,5 +119,6 @@ This is a static site — no build step. Just open `index.html` in a browser, or
 
 ## Known simplifications
 
-- The theme ships with a single "destination detail" concept folded into `destinations.html` (there's no separate per-destination template in Crafto's travel-agency demo) — destination links point to this page rather than 4 separate deep pages. Ask if you'd like these built out as full standalone pages later.
+- The standalone Destinations page was removed (it was showing unrelated demo countries — Poland, Mexico, etc. — left over from the original template and never fully replaced). Links that pointed to it now go to `/safaris/` instead, which covers the same regions in context.
+- The footer copyright year is now dynamic — it reads the visitor's system clock via a small script in `main.js` and always shows the current year, so it never needs manual updating again.
 - Blog comments submit via the contact form pattern (email notification to you), since there's no database to store/display them publicly.

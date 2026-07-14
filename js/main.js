@@ -4030,3 +4030,11 @@ function initMap() {
         }
     });
 }
+
+/* Nature Insight Safaris — dynamic copyright year (auto-updates every year, no manual edits needed) */
+document.addEventListener('DOMContentLoaded', function () {
+    var yearEl = document.getElementById('copyright-year');
+    if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+    }
+});
