@@ -1,0 +1,119 @@
+/* ==============================================================
+   Custom fixes — components referenced in the HTML that have no
+   corresponding rules in the compiled Crafto CSS bundle.
+   ============================================================== */
+
+/* review-style-11: testimonial slider (image + quote layout) */
+.review-style-11 .col-md-5 img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+@media (min-width: 768px) {
+  .review-style-11 .col-md-5 img {
+    height: 300px;
+  }
+}
+.review-style-11 .col-md-7 {
+  padding-top: 20px;
+}
+@media (min-width: 768px) {
+  .review-style-11 .col-md-7 {
+    padding-top: 0;
+  }
+}
+.review-style-11 .vertical-title-center {
+  display: none;
+}
+@media (min-width: 768px) {
+  .review-style-11 .vertical-title-center {
+    display: flex;
+  }
+}
+
+/* review-style-07: testimonial cards grid (defensive sizing) */
+.review-style-07 {
+  display: flex;
+}
+.review-style-07 img.rounded-circle {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+}
+
+/* icon-with-text-style-01: homepage feature box divider */
+.icon-with-text-style-01 {
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+  padding-right: 20px;
+}
+.icon-with-text-style-01:last-child {
+  border-right: none;
+}
+@media (max-width: 767px) {
+  .icon-with-text-style-01 {
+    border-right: none;
+  }
+}
+
+/* fancy-text-style-4: animated wave text container */
+.fancy-text-style-4 {
+  position: relative;
+  display: block;
+}
+.fancy-text-style-4 [data-fancy-text] {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+/* parallax-scrolling-style-1: CTA text block */
+.parallax-scrolling-style-1 {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* push-menu-style-1: mobile slide-out panel */
+.push-menu-style-1 {
+  overflow-y: auto;
+  max-height: 100vh;
+}
+
+/* dropcap-style-01: blog article drop cap */
+.dropcap-style-01 .first-letter {
+  float: left;
+  font-size: 64px;
+  line-height: 56px;
+  font-weight: 600;
+  padding-right: 12px;
+  padding-top: 4px;
+}
+
+/* contact-form-style-02: blog comment form */
+.contact-form-style-02 .form-group {
+  margin-bottom: 20px;
+}
+.contact-form-style-02 input,
+.contact-form-style-02 textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+}
+
+/* social-text-style-08: footer social icons */
+.social-text-style-08 ul.small-icon {
+  display: flex;
+  gap: 14px;
+  justify-content: flex-end;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (max-width: 991px) {
+  .social-text-style-08 ul.small-icon {
+    justify-content: center;
+  }
+}
